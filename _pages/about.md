@@ -98,7 +98,7 @@ arXiv:2507.04315, 2025.<br>
 
 ### Journal Reviewer
 
-- IEEE TCAD
+- IEEE TCAD, ACM TOSEM
 
 ### Teaching Assistant
 
