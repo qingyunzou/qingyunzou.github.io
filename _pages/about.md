@@ -35,7 +35,7 @@ Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/139340)
 
-**Logarithmic Depth Suffices for In-Context Gradient Descent**<br>
+**Logarithmic Depth for Exact In-Context Gradient Descent with Linear Attention**<br>
 Yingze Li, Dong Wang, Xianglong Liu, **Qingyun Zou**, Chunnan Wang, Zhiyu Liang, and Hongzhi Wang.<br>
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/149279)
