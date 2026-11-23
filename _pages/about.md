@@ -20,7 +20,7 @@ My research interests include **LLM for hardware code generation and optimizatio
 IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2026)<br>
 [arXiv](https://arxiv.org/abs/2605.13536) · [PDF](https://arxiv.org/pdf/2605.13536)
 
-**On-Policy Distillation with Open Property-Equivalence Reward for LLM-Based NL-to-SVA Generation**<br>
+**Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation**<br>
 **Qingyun Zou**, Yingze Li, Tianen Liu, Bingsheng He, and Weng-Fai Wong.<br>
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/149770) · [PDF](https://arxiv.org/pdf/2605.13501)
@@ -30,7 +30,7 @@ Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/139277) · [PDF](https://arxiv.org/pdf/2605.15226)
 
-**HDL-RepoBench: Multi-Paradigm Repository-Level Code Completion for Hardware Design Languages**<br>
+**MHRC-Bench: A Multilingual Hardware Repository-Level Code Completion Benchmark**<br>
 **Qingyun Zou**, Jiahao Cui, Nuo Chen, Bingsheng He, and Weng-Fai Wong.<br>
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/139340)
