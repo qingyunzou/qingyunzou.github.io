@@ -81,10 +81,10 @@ arXiv:2507.04315, 2025.<br>
 
 - **ICCAD Student Scholar**
 - **Full Research Scholarship**, National University of Singapore (NUS)
-- **Outstanding Graduate**, Peking University (the only master's student in the department to receive the award)
+- **Excellent Graduate**, Peking University (the only master's student in the department to receive the award)
 - **Academic Excellence Award**, Peking University
 - **University-Level Merit Student**, Peking University
-- **Outstanding Graduate**, Huazhong University of Science and Technology
+- **Excellent Graduate**, Huazhong University of Science and Technology
 - **National Scholarship**, Huazhong University of Science and Technology
 - **Outstanding Undergraduate for Academic Excellence**, Huazhong University of Science and Technology
 - **National First Prize**, [Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)](https://en.mcm.edu.cn/)
