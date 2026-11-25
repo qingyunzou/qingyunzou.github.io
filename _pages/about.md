@@ -52,6 +52,11 @@ FAGEN @ ICML 2026 — Oral<br>
 
 ### Selected Preprint
 
+**Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement**<br>
+Chunlin Tian, Mingjia Fan, Feng Yu, **Qingyun Zou**, Wenju Zhao, Weng-Fai Wong, and Bingsheng He.<br>
+arXiv:2611.32264, 2026.<br>
+[arXiv](https://arxiv.org/abs/2611.32264) · [PDF](https://arxiv.org/pdf/2611.32264)
+
 **Physical AI: A Survey of Models, Learning, Systems, and Open Challenges**<br>
 Bin Gao, Anuj Gautam, Aritra Bagchi, Yunkai Liang, Wentao Li, Ronghui Zhu, Zhi Zhou, Yancan Mao, Xiao Yan, Xin He, **Qingyun Zou**, Wenshuo Yue, Dan Chen, Zhanglu Yan, Fei Xu, Huize Li, Weijie Wang, Tao Ouyang, and Tulika Mitra.<br>
 arXiv:2610.21171, 2026.<br>
