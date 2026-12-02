@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am Qingyun Zou, a Ph.D. student at the School of Computing, National University of Singapore (NUS). I am very fortunate to be advised by Prof. [Weng-Fai Wong](https://www.comp.nus.edu.sg/~wongwf/) and Prof. [Bingsheng He](https://www.comp.nus.edu.sg/~hebs/). I received my master's degree from the [School of Electronics Engineering and Computer Science](https://eecs.pku.edu.cn/) at [Peking University](https://www.pku.edu.cn/) and my bachelor's degree from the [School of Integrated Circuits](https://ic.hust.edu.cn/) at [Huazhong University of Science and Technology](https://www.hust.edu.cn/), and was recognized as an excellent graduate by both universities.
+I am Qingyun Zou, a Ph.D. student at the School of Computing, National University of Singapore (NUS). I am very fortunate to be advised by Prof. [Weng-Fai Wong](https://www.comp.nus.edu.sg/~wongwf/) and Prof. [Bingsheng He](https://www.comp.nus.edu.sg/~hebs/). I received my master's degree from the [School of Electronics Engineering and Computer Science](https://eecs.pku.edu.cn/) at [Peking University](https://www.pku.edu.cn/) and my bachelor's degree from the [School of Integrated Circuits](https://ic.hust.edu.cn/) at [Huazhong University of Science and Technology](https://www.hust.edu.cn/), and was recognized as an **excellent graduate** by both universities.
 
 My research interests include **LLM for hardware code generation and optimization**, **energy-efficient LLM serving**, **LLM agents**, and **multi-agent systems**. I explore how LLMs can support hardware code generation, optimization, and verification, and how serving systems can reduce energy consumption while meeting latency and throughput requirements. I am also interested in how LLM agents use tools and work together on complex tasks, and how to make their reasoning, coordination, and evaluation more reliable.
 
@@ -51,6 +51,11 @@ FAGEN @ ICML 2026 — Oral<br>
 [Paper](https://aclanthology.org/2026.findings-acl.13/) · [PDF](https://aclanthology.org/2026.findings-acl.13.pdf)
 
 ### Selected Preprint
+
+**SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection**<br>
+**Qingyun Zou**, Bin Gao, Chunlin Tian, Wenju Zhao, Mingjia Fan, Zhou Wang, Weng-Fai Wong, Bingsheng He, and Tulika Mitra.<br>
+arXiv:2611.39330, 2026.<br>
+[arXiv](https://arxiv.org/abs/2611.39330) · [PDF](https://arxiv.org/pdf/2611.39330)
 
 **Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement**<br>
 Chunlin Tian, Mingjia Fan, Feng Yu, **Qingyun Zou**, Wenju Zhao, Weng-Fai Wong, and Bingsheng He.<br>
