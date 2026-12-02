@@ -46,10 +46,6 @@ Findings of the Association for Computational Linguistics: ACL 2026<br>
 FAGEN @ ICML 2026 — Oral<br>
 [Paper](https://aclanthology.org/2026.findings-acl.13/) · [PDF](https://aclanthology.org/2026.findings-acl.13.pdf)
 
-**The *u*-Adaptation Frontier for Heavy-Tailed Bandits**<br>
-**Qingyun Zou**.<br>
-AAAI Conference on Artificial Intelligence (AAAI 2027), Main Technical Track
-
 **Reading the Geometry: A Mechanism for When Frozen LLM Text Helps Tabular Foundation Models**<br>
 **Qingyun Zou**, Yingze Li, and Nuo Chen.<br>
 Findings of the Association for Computational Linguistics: EMNLP 2026
