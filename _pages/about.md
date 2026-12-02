@@ -40,15 +40,19 @@ Yingze Li, Dong Wang, Xianglong Liu, **Qingyun Zou**, Chunnan Wang, Zhiyu Liang,
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/149279)
 
-**Reading the Geometry: A Mechanism for When Frozen LLM Text Helps Tabular Foundation Models**<br>
-**Qingyun Zou**, Yingze Li, and Nuo Chen.<br>
-Findings of the Association for Computational Linguistics: EMNLP 2026
-
 **Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation**<br>
 Nuo Chen, Yicheng Tong, Yuzhe Yang, Yufei He, Xueyi Zhang, **Qingyun Zou**, Qian Wang, and Bingsheng He.<br>
 Findings of the Association for Computational Linguistics: ACL 2026<br>
 FAGEN @ ICML 2026 — Oral<br>
 [Paper](https://aclanthology.org/2026.findings-acl.13/) · [PDF](https://aclanthology.org/2026.findings-acl.13.pdf)
+
+**The *u*-Adaptation Frontier for Heavy-Tailed Bandits**<br>
+**Qingyun Zou**.<br>
+AAAI Conference on Artificial Intelligence (AAAI 2027), Main Technical Track
+
+**Reading the Geometry: A Mechanism for When Frozen LLM Text Helps Tabular Foundation Models**<br>
+**Qingyun Zou**, Yingze Li, and Nuo Chen.<br>
+Findings of the Association for Computational Linguistics: EMNLP 2026
 
 ### Selected Preprint
 
