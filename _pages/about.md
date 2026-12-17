@@ -8,8 +8,10 @@ redirect_from:
 ---
 
 I am Qingyun Zou, a Ph.D. student at the School of Computing, National University of Singapore (NUS), where I started in August 2024. I am very fortunate to be advised by Prof. [Weng-Fai Wong](https://www.comp.nus.edu.sg/~wongwf/) and Prof. [Bingsheng He](https://www.comp.nus.edu.sg/~hebs/). I received my master's degree from the [School of Electronics Engineering and Computer Science](https://eecs.pku.edu.cn/) at [Peking University](https://www.pku.edu.cn/) and my bachelor's degree from the [School of Integrated Circuits](https://ic.hust.edu.cn/) at [Huazhong University of Science and Technology](https://www.hust.edu.cn/), and was recognized as an **excellent graduate** by both universities.
+{: .text-justify}
 
-My research interests include **LLM for hardware code generation and optimization**, **energy-efficient LLM serving**, **LLM agents**, and **multi-agent systems**. I explore how LLMs can support hardware code generation, optimization, and verification, and how serving systems can reduce energy consumption while meeting latency and throughput requirements. I am also interested in how LLM agents use tools and work together on complex tasks, and how to make their reasoning, coordination, and evaluation more reliable.
+My research interests include **LLM for hardware code generation and optimization**, **energy-efficient LLM serving**, **LLM agents**, and **multi-agent systems**. I explore how LLMs can support hardware code generation, optimization, and verification, and how serving systems can reduce energy consumption while meeting latency and throughput requirements. I am also interested in how LLM agents use tools and work together on complex tasks, and how to make their reasoning, coordination, and evaluation more reliable. To date, I have published **seven first-author papers at CCF-A conferences**.
+{: .text-justify}
 
 ## Publications
 
@@ -40,6 +42,15 @@ Yingze Li, Dong Wang, Xianglong Liu, **Qingyun Zou**, Chunnan Wang, Zhiyu Liang,
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/149279)
 
+**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
+**Qingyun Zou**, Bin Gao, Wenju Zhao, Weng-Fai Wong, Bingsheng He, and Tulika Mitra.<br>
+International Conference on Learning Representations (ICLR 2027)<br>
+[arXiv](https://arxiv.org/abs/2610.08444) · [PDF](https://arxiv.org/pdf/2610.08444)
+
+**Parallel Unmasking under Unknown Dependence: Exact Minimax Batching**<br>
+Yingze Li, Ben Wu, Xianglong Liu, **Qingyun Zou**, Zhiyu Liang, and Hongzhi Wang.<br>
+International Conference on Learning Representations (ICLR 2027)
+
 **Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation**<br>
 Nuo Chen, Yicheng Tong, Yuzhe Yang, Yufei He, Xueyi Zhang, **Qingyun Zou**, Qian Wang, and Bingsheng He.<br>
 Findings of the Association for Computational Linguistics: ACL 2026<br>
@@ -67,11 +78,6 @@ Bin Gao, Anuj Gautam, Aritra Bagchi, Yunkai Liang, Wentao Li, Ronghui Zhu, Zhi Z
 arXiv:2610.21171, 2026.<br>
 [arXiv](https://arxiv.org/abs/2610.21171) · [PDF](https://arxiv.org/pdf/2610.21171)
 
-**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
-**Qingyun Zou**, Bin Gao, Wenju Zhao, Weng-Fai Wong, Bingsheng He, and Tulika Mitra.<br>
-arXiv:2610.08444, 2026.<br>
-[arXiv](https://arxiv.org/abs/2610.08444) · [PDF](https://arxiv.org/pdf/2610.08444)
-
 **ECO: Energy-Oriented Configuration Optimization for Attention FFN Disaggregated LLM Serving**<br>
 **Qingyun Zou**, Bin Gao, Zhuobin Huang, Weng-Fai Wong, Tulika Mitra, and Bingsheng He.<br>
 arXiv:2610.08373, 2026.<br>
@@ -89,7 +95,7 @@ arXiv:2507.04315, 2025.<br>
 
 ## Awards
 
-- **ICCAD Student Scholar**
+- **ICCAD Student Scholar**, **AAAI Student Scholar**
 - **Full Research Scholarship**, National University of Singapore (NUS)
 - **Excellent Graduate**, Peking University (the only master's student in the department to receive the award)
 - **Academic Excellence Award**, Peking University
