@@ -17,6 +17,15 @@ My research interests include **LLM for hardware code generation and optimizatio
 
 ### Selected Published Papers
 
+**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
+**Qingyun Zou**, Bin Gao, Wenju Zhao, Weng-Fai Wong, Bingsheng He, and Tulika Mitra.<br>
+International Conference on Learning Representations (ICLR 2027)<br>
+[arXiv](https://arxiv.org/abs/2610.08444) · [PDF](https://arxiv.org/pdf/2610.08444)
+
+**Parallel Unmasking under Unknown Dependence: Exact Minimax Batching**<br>
+Yingze Li, Ben Wu, Xianglong Liu, **Qingyun Zou**, Zhiyu Liang, and Hongzhi Wang.<br>
+International Conference on Learning Representations (ICLR 2027)
+
 **HLS-Seek: QoR-Aware Code Generation for High-Level Synthesis via Proxy Comparative Reward Reinforcement Learning**<br>
 **Qingyun Zou**, Feng Yu, Hongshi Tan, Yao Chen, Bingsheng He, and Weng-Fai Wong.<br>
 IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2026)<br>
@@ -41,15 +50,6 @@ Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 Yingze Li, Dong Wang, Xianglong Liu, **Qingyun Zou**, Chunnan Wang, Zhiyu Liang, and Hongzhi Wang.<br>
 Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
 [Paper](https://neurips.cc/virtual/2026/poster/149279)
-
-**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
-**Qingyun Zou**, Bin Gao, Wenju Zhao, Weng-Fai Wong, Bingsheng He, and Tulika Mitra.<br>
-International Conference on Learning Representations (ICLR 2027)<br>
-[arXiv](https://arxiv.org/abs/2610.08444) · [PDF](https://arxiv.org/pdf/2610.08444)
-
-**Parallel Unmasking under Unknown Dependence: Exact Minimax Batching**<br>
-Yingze Li, Ben Wu, Xianglong Liu, **Qingyun Zou**, Zhiyu Liang, and Hongzhi Wang.<br>
-International Conference on Learning Representations (ICLR 2027)
 
 **Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation**<br>
 Nuo Chen, Yicheng Tong, Yuzhe Yang, Yufei He, Xueyi Zhang, **Qingyun Zou**, Qian Wang, and Bingsheng He.<br>
