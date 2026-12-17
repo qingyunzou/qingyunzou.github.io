@@ -10,7 +10,7 @@ redirect_from:
 I am Qingyun Zou, a Ph.D. student at the School of Computing, National University of Singapore (NUS), where I started in August 2024. I am very fortunate to be advised by Prof. [Weng-Fai Wong](https://www.comp.nus.edu.sg/~wongwf/) and Prof. [Bingsheng He](https://www.comp.nus.edu.sg/~hebs/). I received my master's degree from the [School of Electronics Engineering and Computer Science](https://eecs.pku.edu.cn/) at [Peking University](https://www.pku.edu.cn/) and my bachelor's degree from the [School of Integrated Circuits](https://ic.hust.edu.cn/) at [Huazhong University of Science and Technology](https://www.hust.edu.cn/), and was recognized as an **excellent graduate** by both universities.
 {: .text-justify}
 
-My research interests include **LLM for hardware code generation and optimization**, **energy-efficient LLM serving**, **LLM agents**, and **multi-agent systems**. I explore how LLMs can support hardware code generation, optimization, and verification, and how serving systems can reduce energy consumption while meeting latency and throughput requirements. I am also interested in how LLM agents use tools and work together on complex tasks, and how to make their reasoning, coordination, and evaluation more reliable. To date, I have published seven first-author papers at CCF-A conferences.
+My research focuses on two directions: **LLM for hardware code generation and optimization** and **energy-efficient LLM systems**. In the first, I explore how LLMs and LLM agents can support hardware code generation, optimization, and verification. In the second, I study how LLM inference and serving systems can reduce energy consumption while meeting latency and throughput requirements. To date, I have published seven first-author papers at CCF-A conferences.
 {: .text-justify}
 
 ## Publications
@@ -95,12 +95,12 @@ arXiv:2507.04315, 2025.<br>
 
 ## Awards
 
-- **ICCAD Student Scholar**, **AAAI Student Scholar**
+- **ICCAD Student Scholar**
 - **Full Research Scholarship**, National University of Singapore (NUS)
 - **Excellent Graduate**, Peking University (the only master's student in the department to receive the award)
 - **Academic Excellence Award**, Peking University
 - **University-Level Merit Student**, Peking University
-- **Excellent Graduate**, Huazhong University of Science and Technology
+- **Excellent Graduate** and **Outstanding Undergraduate Thesis**, Huazhong University of Science and Technology
 - **National Scholarship**, Huazhong University of Science and Technology
 - **Outstanding Undergraduate for Academic Excellence**, Huazhong University of Science and Technology
 - **National First Prize**, [Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)](https://en.mcm.edu.cn/)
