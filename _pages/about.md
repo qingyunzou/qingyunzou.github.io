@@ -36,7 +36,7 @@ My research focuses on two directions: **LLM for hardware code generation and op
 1. Nuo Chen, Zhiyuan Hu, **Qingyun Zou**, Jiaying Wu, Qian Wang, Bryan Hooi, Bingsheng He, “[JudgeLRM: Large Reasoning Models as a Judge](https://arxiv.org/abs/2504.00050)”, arXiv preprint arXiv:2504.00050, 2025.
 1. **Qingyun Zou**, Nuo Chen, Yao Chen, Bingsheng He, Weng-Fai Wong, “[HLStrans: Dataset for LLM-Driven C-to-HLS Hardware Code Synthesis](https://arxiv.org/abs/2507.04315)”, arXiv preprint arXiv:2507.04315, 2025.
 
-## Awards
+## Selected Awards {#awards}
 
 - **ICCAD Student Scholar**
 - **Full Research Scholarship**, National University of Singapore
