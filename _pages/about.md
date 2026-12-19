@@ -25,7 +25,7 @@ My research focuses on two directions: **LLM for hardware code generation and op
 1. **Qingyun Zou**, Jiahao Cui, Nuo Chen, Bingsheng He, Weng-Fai Wong, “[MHRC-Bench: A Multilingual Hardware Repository-Level Code Completion Benchmark](https://neurips.cc/virtual/2026/poster/139340)”, in the Proceedings of Conference on Neural Information Processing Systems (NeurIPS), Sydney, Australia, 2026.
 1. Yingze Li, Dong Wang, Xianglong Liu, **Qingyun Zou**, Chunnan Wang, Zhiyu Liang, Hongzhi Wang, “[Logarithmic Depth for Exact In-Context Gradient Descent with Linear Attention](https://neurips.cc/virtual/2026/poster/149279)”, in the Proceedings of Conference on Neural Information Processing Systems (NeurIPS), Sydney, Australia, 2026.
 1. Nuo Chen, Yicheng Tong, Yuzhe Yang, Yufei He, Xueyi Zhang, **Qingyun Zou**, Qian Wang, Bingsheng He, “[Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation](https://aclanthology.org/2026.findings-acl.13/)”, in Findings of the Association for Computational Linguistics: ACL, San Diego, CA, US, 2026.
-1. **Qingyun Zou**, Yingze Li, Nuo Chen, “Reading the Geometry: A Mechanism for When Frozen LLM Text Helps Tabular Foundation Models”, in Findings of the Association for Computational Linguistics: EMNLP, Budapest, Hungary, 2026.
+1. **Qingyun Zou**, Yingze Li, Nuo Chen, “[Reading the Geometry: A Mechanism for When Frozen LLM Text Helps Tabular Foundation Models](https://aclanthology.org/2026.findings-emnlp.2028/)”, in Findings of the Association for Computational Linguistics: EMNLP, Budapest, Hungary, 2026.
 
 ### Selected Preprint
 
