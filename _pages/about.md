@@ -46,7 +46,7 @@ My research focuses on two directions: **LLM for hardware code generation and op
 - **Excellent Graduate** and **Outstanding Undergraduate Thesis**, Huazhong University of Science and Technology
 - **National Scholarship**, Huazhong University of Science and Technology
 - **Outstanding Undergraduate for Academic Excellence**, Huazhong University of Science and Technology
-- **National First Prize**, [Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)](https://en.mcm.edu.cn/)
+- **National First Prize**, Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)
 - **National Second Prize**, National Integrated Circuit Design and System Contest
 
 ## Service
