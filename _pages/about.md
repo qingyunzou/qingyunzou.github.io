@@ -53,7 +53,7 @@ My research focuses on two directions: **LLM for hardware code generation and op
 
 ### Conference Program Committee Member / Reviewer
 
-- ICLR
+- ICLR, CVPR
 
 ### Journal Reviewer
 
