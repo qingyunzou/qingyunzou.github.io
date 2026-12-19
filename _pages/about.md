@@ -17,81 +17,24 @@ My research focuses on two directions: **LLM for hardware code generation and op
 
 ### Selected Published Papers
 
-**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
-**Qingyun Zou**, Bin Gao, Wenju Zhao, Weng-Fai Wong, Bingsheng He, and Tulika Mitra.<br>
-International Conference on Learning Representations (ICLR 2027)<br>
-[arXiv](https://arxiv.org/abs/2610.08444) · [PDF](https://arxiv.org/pdf/2610.08444)
-
-**Parallel Unmasking under Unknown Dependence: Exact Minimax Batching**<br>
-Yingze Li, Ben Wu, Xianglong Liu, **Qingyun Zou**, Zhiyu Liang, and Hongzhi Wang.<br>
-International Conference on Learning Representations (ICLR 2027)
-
-**HLS-Seek: QoR-Aware Code Generation for High-Level Synthesis via Proxy Comparative Reward Reinforcement Learning**<br>
-**Qingyun Zou**, Feng Yu, Hongshi Tan, Yao Chen, Bingsheng He, and Weng-Fai Wong.<br>
-IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2026)<br>
-[arXiv](https://arxiv.org/abs/2605.13536) · [PDF](https://arxiv.org/pdf/2605.13536)
-
-**Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation**<br>
-**Qingyun Zou**, Yingze Li, Tianen Liu, Bingsheng He, and Weng-Fai Wong.<br>
-Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
-[Paper](https://neurips.cc/virtual/2026/poster/149770) · [PDF](https://arxiv.org/pdf/2605.13501)
-
-**Is Agentic AI Ready for Real-World Hardware Engineering? A Deep Dive with Phoenix-bench**<br>
-**Qingyun Zou**, Feng Yu, Hongshi Tan, Jiahao Cui, Bingsheng He, and Weng-Fai Wong.<br>
-Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
-[Paper](https://neurips.cc/virtual/2026/poster/139277) · [PDF](https://arxiv.org/pdf/2605.15226)
-
-**MHRC-Bench: A Multilingual Hardware Repository-Level Code Completion Benchmark**<br>
-**Qingyun Zou**, Jiahao Cui, Nuo Chen, Bingsheng He, and Weng-Fai Wong.<br>
-Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
-[Paper](https://neurips.cc/virtual/2026/poster/139340)
-
-**Logarithmic Depth for Exact In-Context Gradient Descent with Linear Attention**<br>
-Yingze Li, Dong Wang, Xianglong Liu, **Qingyun Zou**, Chunnan Wang, Zhiyu Liang, and Hongzhi Wang.<br>
-Conference on Neural Information Processing Systems (NeurIPS 2026)<br>
-[Paper](https://neurips.cc/virtual/2026/poster/149279)
-
-**Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation**<br>
-Nuo Chen, Yicheng Tong, Yuzhe Yang, Yufei He, Xueyi Zhang, **Qingyun Zou**, Qian Wang, and Bingsheng He.<br>
-Findings of the Association for Computational Linguistics: ACL 2026<br>
-FAGEN @ ICML 2026 — Oral<br>
-[Paper](https://aclanthology.org/2026.findings-acl.13/) · [PDF](https://aclanthology.org/2026.findings-acl.13.pdf)
-
-**Reading the Geometry: A Mechanism for When Frozen LLM Text Helps Tabular Foundation Models**<br>
-**Qingyun Zou**, Yingze Li, and Nuo Chen.<br>
-Findings of the Association for Computational Linguistics: EMNLP 2026
+1. **Qingyun Zou**, Bin Gao, Wenju Zhao, Weng-Fai Wong, Bingsheng He, Tulika Mitra, “[ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference](https://arxiv.org/abs/2610.08444)”, in the Proceedings of International Conference on Learning Representations (ICLR), CA, US, 2027.
+1. Yingze Li, Ben Wu, Xianglong Liu, **Qingyun Zou**, Zhiyu Liang, Hongzhi Wang, “Parallel Unmasking under Unknown Dependence: Exact Minimax Batching”, in the Proceedings of International Conference on Learning Representations (ICLR), CA, US, 2027.
+1. **Qingyun Zou**, Feng Yu, Hongshi Tan, Yao Chen, Bingsheng He, Weng-Fai Wong, “[HLS-Seek: QoR-Aware Code Generation for High-Level Synthesis via Proxy Comparative Reward Reinforcement Learning](https://arxiv.org/abs/2605.13536)”, in the Proceedings of IEEE/ACM International Conference on Computer-Aided Design (ICCAD), San Jose, CA, US, 2026.
+1. **Qingyun Zou**, Yingze Li, Tianen Liu, Bingsheng He, Weng-Fai Wong, “[Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation](https://arxiv.org/abs/2605.13501)”, in the Proceedings of Conference on Neural Information Processing Systems (NeurIPS), Sydney, Australia, 2026.
+1. **Qingyun Zou**, Feng Yu, Hongshi Tan, Jiahao Cui, Bingsheng He, Weng-Fai Wong, “[Is Agentic AI Ready for Real-World Hardware Engineering? A Deep Dive with Phoenix-bench](https://arxiv.org/abs/2605.15226)”, in the Proceedings of Conference on Neural Information Processing Systems (NeurIPS), Sydney, Australia, 2026.
+1. **Qingyun Zou**, Jiahao Cui, Nuo Chen, Bingsheng He, Weng-Fai Wong, “[MHRC-Bench: A Multilingual Hardware Repository-Level Code Completion Benchmark](https://neurips.cc/virtual/2026/poster/139340)”, in the Proceedings of Conference on Neural Information Processing Systems (NeurIPS), Sydney, Australia, 2026.
+1. Yingze Li, Dong Wang, Xianglong Liu, **Qingyun Zou**, Chunnan Wang, Zhiyu Liang, Hongzhi Wang, “[Logarithmic Depth for Exact In-Context Gradient Descent with Linear Attention](https://neurips.cc/virtual/2026/poster/149279)”, in the Proceedings of Conference on Neural Information Processing Systems (NeurIPS), Sydney, Australia, 2026.
+1. Nuo Chen, Yicheng Tong, Yuzhe Yang, Yufei He, Xueyi Zhang, **Qingyun Zou**, Qian Wang, Bingsheng He, “[Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation](https://aclanthology.org/2026.findings-acl.13/)”, in Findings of the Association for Computational Linguistics: ACL, San Diego, CA, US, 2026. **Oral at FAGEN @ ICML 2026**
+1. **Qingyun Zou**, Yingze Li, Nuo Chen, “Reading the Geometry: A Mechanism for When Frozen LLM Text Helps Tabular Foundation Models”, in Findings of the Association for Computational Linguistics: EMNLP, Budapest, Hungary, 2026.
 
 ### Selected Preprint
 
-**SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection**<br>
-**Qingyun Zou**, Bin Gao, Chunlin Tian, Wenju Zhao, Mingjia Fan, Zhou Wang, Weng-Fai Wong, Bingsheng He, and Tulika Mitra.<br>
-arXiv:2611.39330, 2026.<br>
-[arXiv](https://arxiv.org/abs/2611.39330) · [PDF](https://arxiv.org/pdf/2611.39330)
-
-**Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement**<br>
-Chunlin Tian, Mingjia Fan, Feng Yu, **Qingyun Zou**, Wenju Zhao, Weng-Fai Wong, and Bingsheng He.<br>
-arXiv:2611.32264, 2026.<br>
-[arXiv](https://arxiv.org/abs/2611.32264) · [PDF](https://arxiv.org/pdf/2611.32264)
-
-**Physical AI: A Survey of Models, Learning, Systems, and Open Challenges**<br>
-Bin Gao, Anuj Gautam, Aritra Bagchi, Yunkai Liang, Wentao Li, Ronghui Zhu, Zhi Zhou, Yancan Mao, Xiao Yan, Xin He, **Qingyun Zou**, Wenshuo Yue, Dan Chen, Zhanglu Yan, Fei Xu, Huize Li, Weijie Wang, Tao Ouyang, and Tulika Mitra.<br>
-arXiv:2610.21171, 2026.<br>
-[arXiv](https://arxiv.org/abs/2610.21171) · [PDF](https://arxiv.org/pdf/2610.21171)
-
-**ECO: Energy-Oriented Configuration Optimization for Attention FFN Disaggregated LLM Serving**<br>
-**Qingyun Zou**, Bin Gao, Zhuobin Huang, Weng-Fai Wong, Tulika Mitra, and Bingsheng He.<br>
-arXiv:2610.08373, 2026.<br>
-[arXiv](https://arxiv.org/abs/2610.08373) · [PDF](https://arxiv.org/pdf/2610.08373)
-
-**JudgeLRM: Large Reasoning Models as a Judge**<br>
-Nuo Chen, Zhiyuan Hu, **Qingyun Zou**, Jiaying Wu, Qian Wang, Bryan Hooi, and Bingsheng He.<br>
-arXiv:2504.00050, 2025.<br>
-[arXiv](https://arxiv.org/abs/2504.00050) · [PDF](https://arxiv.org/pdf/2504.00050)
-
-**HLStrans: Dataset for LLM-Driven C-to-HLS Hardware Code Synthesis**<br>
-**Qingyun Zou**, Nuo Chen, Yao Chen, Bingsheng He, and Weng-Fai Wong.<br>
-arXiv:2507.04315, 2025.<br>
-[arXiv](https://arxiv.org/abs/2507.04315) · [PDF](https://arxiv.org/pdf/2507.04315)
+1. **Qingyun Zou**, Bin Gao, Chunlin Tian, Wenju Zhao, Mingjia Fan, Zhou Wang, Weng-Fai Wong, Bingsheng He, Tulika Mitra, “[SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection](https://arxiv.org/abs/2611.39330)”, arXiv preprint arXiv:2611.39330, 2026.
+1. Chunlin Tian, Mingjia Fan, Feng Yu, **Qingyun Zou**, Wenju Zhao, Weng-Fai Wong, Bingsheng He, “[Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement](https://arxiv.org/abs/2611.32264)”, arXiv preprint arXiv:2611.32264, 2026.
+1. Bin Gao, Anuj Gautam, Aritra Bagchi, Yunkai Liang, Wentao Li, Ronghui Zhu, Zhi Zhou, Yancan Mao, Xiao Yan, Xin He, **Qingyun Zou**, Wenshuo Yue, Dan Chen, Zhanglu Yan, Fei Xu, Huize Li, Weijie Wang, Tao Ouyang, Tulika Mitra, “[Physical AI: A Survey of Models, Learning, Systems, and Open Challenges](https://arxiv.org/abs/2610.21171)”, arXiv preprint arXiv:2610.21171, 2026.
+1. **Qingyun Zou**, Bin Gao, Zhuobin Huang, Weng-Fai Wong, Tulika Mitra, Bingsheng He, “[ECO: Energy-Oriented Configuration Optimization for Attention FFN Disaggregated LLM Serving](https://arxiv.org/abs/2610.08373)”, arXiv preprint arXiv:2610.08373, 2026.
+1. Nuo Chen, Zhiyuan Hu, **Qingyun Zou**, Jiaying Wu, Qian Wang, Bryan Hooi, Bingsheng He, “[JudgeLRM: Large Reasoning Models as a Judge](https://arxiv.org/abs/2504.00050)”, arXiv preprint arXiv:2504.00050, 2025.
+1. **Qingyun Zou**, Nuo Chen, Yao Chen, Bingsheng He, Weng-Fai Wong, “[HLStrans: Dataset for LLM-Driven C-to-HLS Hardware Code Synthesis](https://arxiv.org/abs/2507.04315)”, arXiv preprint arXiv:2507.04315, 2025.
 
 ## Awards
 
