@@ -57,7 +57,10 @@ My research focuses on two directions: **LLM for hardware code generation and op
 
 ### Journal Reviewer
 
-- IEEE TCAD, ACM TOSEM
+- IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- ACM Transactions on Software Engineering and Methodology
+- IEEE Open Journal of the Computer Society
+- IEEE Transactions on Audio, Speech and Language Processing
 
 ### Teaching Assistant
 
